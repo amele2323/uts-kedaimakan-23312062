@@ -1,4 +1,4 @@
-# KantinKita
+# KedaiMakan
 
 ## 1. Tujuan Proyek
 KantinKita adalah sistem informasi kantin
