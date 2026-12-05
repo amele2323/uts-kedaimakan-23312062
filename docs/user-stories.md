@@ -19,3 +19,15 @@ Referensi: Issue #11.
 ## User Story 5 - Mengelola Stok
 Sebagai pemilik stan, saya ingin memperbarui stok agar informasi ketersediaan makanan selalu akurat.
 Referensi: Issue #14.
+
+## Prioritas User Stories
+
+| User Story | Prioritas |
+|---|---|
+| Login Kasir | Tinggi |
+| Pemesanan Makanan | Tinggi |
+| Melihat Status Pesanan | Sedang |
+| Mengelola Menu | Tinggi |
+| Mengelola Stok | Sedang |
+
+Prioritas digunakan untuk menentukan urutan pengerjaan fitur berdasarkan kebutuhan pengguna.
