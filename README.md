@@ -45,3 +45,22 @@ stok yang tidak akurat.
 Catatan: Repository ini merupakan dokumentasi
 awal proyek dan belum menyediakan aplikasi
 yang dapat dijalankan.
+
+## Panduan Penggunaan Repository
+
+### Struktur Dokumentasi
+Folder docs/ berisi dokumentasi proyek KantinKita, meliputi:
+- Visi produk
+- Ruang lingkup proyek
+- Profil pengguna
+- Kebutuhan fungsional dan nonfungsional
+- User stories
+- Acceptance criteria
+
+### Cara Menggunakan Repository
+1. Clone repository dari GitHub.
+2. Masuk ke folder proyek.
+3. Baca dokumentasi pada folder docs/.
+4. Gunakan dokumentasi sebagai acuan pengembangan KantinKita.
+
+Repository ini digunakan untuk mendokumentasikan perencanaan dan kebutuhan sistem KantinKita.
